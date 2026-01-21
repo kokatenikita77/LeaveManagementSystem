@@ -1,0 +1,40 @@
+<!-- WebContent/WEB-INF/web.xml -->
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="3.0">
+    <display-name>LeaveManagement</display-name>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.lms.servlets.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ApplyLeaveServlet</servlet-name>
+        <servlet-class>com.lms.servlets.ApplyLeaveServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ApplyLeaveServlet</servlet-name>
+        <url-pattern>/applyLeave</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateLeaveStatusServlet</servlet-name>
+        <servlet-class>com.lms.servlets.UpdateLeaveStatusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateLeaveStatusServlet</servlet-name>
+        <url-pattern>/updateStatus</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>com.lms.servlets.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+</web-app>

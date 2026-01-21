@@ -1,0 +1,24 @@
+# Eclipse / IDE
+.classpath
+.project
+.settings/
+.metadata/
+.recommenders/
+
+# Build output
+build/
+bin/
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+
+# JAR files (ignore all jars)
+*.jar
